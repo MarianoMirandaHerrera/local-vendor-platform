@@ -1,0 +1,41 @@
+{
+	// Name for the dev container displayed in the UI.
+	"name": "local-vendor-platform-dev",
+
+	"build": {
+		// Path is relative to the devcontainer.json file.
+		"dockerfile": "Dockerfile"
+	},
+
+	"customizations": {
+		// Configure properties specific to VS Code.
+		"vscode": {
+			// Set *default* container specific settings.json values 
+			// on container create.
+			"settings": {},
+			// An array of extension IDs that specify the extensions 
+			// that should be installed inside the container when it 
+			// is created. Defaults to [].
+			"extensions": [
+				"vscjava.vscode-java-pack",		// Java language support
+				"vmware.vscode-boot-dev-pack",	// SpringBoot Tools     
+				"redhat.vscode-xml"				// XML support for configs
+			],
+		}
+}
+
+	// Features to add to the dev container.
+	// "features": {},
+
+	// Creates a list of ports inside the container available locally.
+	// "forwardPorts": [],
+
+	// Runs commands after the container is created.
+	// "postCreateCommand": "cat /etc/os-release",
+
+	// Configure tool-specific properties.
+	// "customizations": {},
+
+	// Connect as an existing user other than the container default.
+	// "remoteUser": "devcontainer"
+}
