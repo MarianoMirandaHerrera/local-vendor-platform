@@ -15,7 +15,7 @@
 			"settings": {},
 			// An array of extension IDs that specify the extensions 
 			// that should be installed inside the container when it 
-			// is created. Defaults to [].
+			// is created.
 			"extensions": [
 				"vscjava.vscode-java-pack",		// Java language support
 				"vmware.vscode-boot-dev-pack",	// SpringBoot Tools     
