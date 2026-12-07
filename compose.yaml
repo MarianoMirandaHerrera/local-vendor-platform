@@ -1,0 +1,9 @@
+name: local-vendor-platform-dev
+services:
+  devcontainer:
+    build:
+      context: ./.devcontainer
+      dockerfile: Dockerfile
+    volumes:
+      - .:/workspaces/${PROJECT_NAME}:cached
+    command: sleep infinity
